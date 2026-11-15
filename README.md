@@ -7,7 +7,7 @@
 > Computer Science & Engineering
 ```
 
-[Portfolio](https://bhargav-portfolio-app.vercel.app) •\
+[Portfolio]([https://bhargav-portfolio-app.vercel.app](https://bhargav-s-app.vercel.app/)) •\
 [LinkedIn](https://www.linkedin.com/in/bhargavshekokar/) •\
 [Email](mailto:bnshekokar@gmail.com): bnshekokar@gmail.com
 

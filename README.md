@@ -6,7 +6,10 @@
 
 <br/>
 
-<img src="./sample.gif" width="380" alt="Oggy Heatwave"/>
+<!-- <img src="./sample.gif" width="380" alt="Oggy Heatwave"/> -->
+<p align="center">
+  <img src="./sample.gif" alt="Banner" width="100%" />
+</p>
 
 <br/><br/>
 

@@ -391,26 +391,21 @@ understanding machine learning algorithms.
 </details>
 
 ---
-
 ## GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BhargavShekokar3425&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BhargavShekokar3425&theme=tokyonight" alt="Profile Details"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BhargavShekokar3425&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BhargavShekokar3425&theme=tokyonight" alt="GitHub Stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BhargavShekokar3425&theme=tokyonight" alt="Top Languages"/>
 
-<br/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=BhargavShekokar3425&theme=tokyonight" alt="Most Used Languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=BhargavShekokar3425&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
 
-<img src="https://streak-stats.demolab.com?user=BhargavShekokar3425&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=BhargavShekokar3425&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity"/>
+<img width="100%" src="https://streak-stats.demolab.com?user=BhargavShekokar3425&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
-
----
 
 ## Currently Exploring
 
